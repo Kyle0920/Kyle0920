@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI-000000?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-000000?style=flat" />
   <img src="https://img.shields.io/badge/status-learning-brightgreen?style=flat" />
 </p>
 
@@ -12,5 +12,5 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,git,vscode" />
-  <img src="https://cdn.simpleicons.org/openai/000000" height="48" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" height="48" />
 </p>
