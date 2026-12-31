@@ -1,16 +1,11 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-000000?style=flat&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/status-learning-brightgreen?style=flat" />
+</p>
 
-<!--
-**Kyle0920/Kyle0920** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=%E4%B8%8E+AI+%E5%85%B1%E5%90%8C%E8%BF%9B%E6%AD%A5;Growing+together+with+AI" alt="Typing SVG" />
+  </a>
+</p>
