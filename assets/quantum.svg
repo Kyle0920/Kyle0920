@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="nucleus" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bfe9ff"/>
+      <stop offset="45%" stop-color="#36BCF7"/>
+      <stop offset="100%" stop-color="#0b5fa5" stop-opacity="0.15"/>
+    </radialGradient>
+    <path id="orbit" d="M 20,120 a 100,38 0 1,0 200,0 a 100,38 0 1,0 -200,0" fill="none"/>
+  </defs>
+  <g fill="none" stroke="#36BCF7" stroke-opacity="0.55" stroke-width="1.6">
+    <ellipse cx="120" cy="120" rx="100" ry="38"/>
+    <ellipse cx="120" cy="120" rx="100" ry="38" transform="rotate(60 120 120)"/>
+    <ellipse cx="120" cy="120" rx="100" ry="38" transform="rotate(120 120 120)"/>
+  </g>
+  <circle cx="120" cy="120" r="26" fill="url(#nucleus)">
+    <animate attributeName="r" values="24;28;24" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="6" fill="#7fdcff">
+    <animateMotion dur="4s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
+  </circle>
+  <g transform="rotate(60 120 120)">
+    <circle r="6" fill="#c792ff">
+      <animateMotion dur="5.5s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
+    </circle>
+  </g>
+  <g transform="rotate(120 120 120)">
+    <circle r="6" fill="#6fffc9">
+      <animateMotion dur="7s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
+    </circle>
+  </g>
+</svg>
