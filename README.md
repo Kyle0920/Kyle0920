@@ -14,7 +14,6 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,rust,pytorch,git,vscode" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" height="48" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=120&section=footer" width="100%" />
