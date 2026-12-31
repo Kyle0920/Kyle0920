@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/infinity.svg?v=2" width="300" alt="Infinity" />
+  <img src="assets/infinity-nebula.svg" width="300" alt="Infinity" />
 </p>
 
 <p align="center">
