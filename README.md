@@ -1,4 +1,4 @@
-<img src="assets/stars.svg" width="100%" alt="" />
+<img src="assets/stars-top.svg" width="100%" alt="" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
@@ -20,4 +20,4 @@
   <img src="https://skillicons.dev/icons?i=py,cpp,rust,pytorch,git,vscode" />
 </p>
 
-<img src="assets/stars.svg" width="100%" alt="" />
+<img src="assets/stars-bottom.svg" width="100%" alt="" />
