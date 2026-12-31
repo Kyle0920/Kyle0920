@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="72" viewBox="0 0 800 72">
+<style>
+text { font-family: "Source Han Rounded SC", "思源圆体", "Noto Sans Rounded SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+</style>
+<defs>
+<clipPath id="cn"><rect x="262" y="8" height="56" width="0">
+<animate attributeName="width" values="0;276;276;0;0" keyTimes="0;0.18;0.38;0.46;1" dur="10s" repeatCount="indefinite"/>
+</rect></clipPath>
+<clipPath id="en"><rect x="182" y="8" height="56" width="0">
+<animate attributeName="width" values="0;0;436;436;0" keyTimes="0;0.5;0.72;0.92;1" dur="10s" repeatCount="indefinite"/>
+</rect></clipPath>
+</defs>
+<text x="400" y="47" text-anchor="middle" font-size="34" font-weight="600" letter-spacing="2" fill="#8fd8ff" clip-path="url(#cn)">与 AI 共同进步</text>
+<text x="400" y="47" text-anchor="middle" font-size="30" font-weight="600" letter-spacing="1" fill="#8fd8ff" clip-path="url(#en)">Growing together with AI</text>
+</svg>
