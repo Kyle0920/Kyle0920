@@ -12,6 +12,11 @@
   </a>
 </p>
 
+
+<p align="center">
+  <img src="assets/quantum.svg" width="180" alt="Quantum atom" />
+</p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,rust,pytorch,git,vscode" />
 </p>
