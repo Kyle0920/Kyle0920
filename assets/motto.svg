@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="72" viewBox="0 0 800 72">
+<style>
+text { font-family: "Source Han Rounded SC", "思源圆体", "Noto Sans Rounded SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+</style>
+<text x="400" y="47" text-anchor="middle" font-size="34" font-weight="600" letter-spacing="2" fill="#FF5A2E">与 AI 共同进步
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.42;0.5;0.92;1" dur="8s" repeatCount="indefinite"/></text>
+<text x="400" y="47" text-anchor="middle" font-size="30" font-weight="600" letter-spacing="1" fill="#FF5A2E" opacity="0">Growing together with AI
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42;0.5;0.92;1" dur="8s" repeatCount="indefinite"/></text>
+</svg>
