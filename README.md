@@ -9,3 +9,8 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=%E4%B8%8E+AI+%E5%85%B1%E5%90%8C%E8%BF%9B%E6%AD%A5;Growing+together+with+AI" alt="Typing SVG" />
   </a>
 </p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,git,vscode" />
+  <img src="https://cdn.simpleicons.org/openai/000000" height="48" />
+</p>
