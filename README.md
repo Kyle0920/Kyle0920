@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/motto-v2.svg" width="520" alt="与 AI 共同进步 · Growing together with AI" />
+  <img src="assets/motto-v3.svg" width="520" alt="与 AI 共同进步 · Growing together with AI" />
 </p>
 
 <p align="center">
