@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=shark&color=gradient&customColorList=0,2,2,5,30&height=120&section=header" width="100%" />
+<img src="assets/galaxy-header.svg" width="100%" alt="Galaxy" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
@@ -21,4 +21,4 @@
   <img src="https://skillicons.dev/icons?i=py,cpp,rust,pytorch,git,vscode" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=shark&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer" width="100%" />
+<img src="assets/galaxy-footer.svg" width="100%" alt="Galaxy" />
