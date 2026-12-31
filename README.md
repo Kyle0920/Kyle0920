@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,git,vscode" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,rust,pytorch,git,vscode" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" height="48" />
 </p>
 
