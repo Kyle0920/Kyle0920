@@ -531,7 +531,4 @@
 <circle cx="210" cy="120" r="16" fill="url(#core)">
 <animate attributeName="r" values="14;18;14" dur="4s" repeatCount="indefinite"/>
 </circle>
-<circle r="4" fill="#ffffff">
-<animateMotion dur="9s" repeatCount="indefinite"><mpath href="#lemniscate"/></animateMotion>
-</circle>
 </svg>
