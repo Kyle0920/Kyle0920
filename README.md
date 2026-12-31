@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/quantum.svg" width="180" alt="Quantum atom" />
+  <img src="assets/infinity.svg" width="300" alt="Infinity" />
 </p>
 
 <p align="center">
