@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=%E4%B8%8E+AI+%E5%85%B1%E5%90%8C%E8%BF%9B%E6%AD%A5;Growing+together+with+AI" alt="Typing SVG" />
-  </a>
+  <img src="assets/motto.svg" width="520" alt="与 AI 共同进步 · Growing together with AI" />
 </p>
 
 <p align="center">
